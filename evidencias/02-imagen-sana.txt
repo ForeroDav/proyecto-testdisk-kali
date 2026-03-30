@@ -1,0 +1,15 @@
+TestDisk 7.2, Data Recovery Utility, February 2024
+Christophe GRENIER <grenier@cgsecurity.org>
+https://www.cgsecurity.org
+Please wait...
+Disk /mnt/c/Users/USUARIO/proyecto-testdisk-kali/lab-output/lab-testdisk.img - 67 MB / 64 MiB - CHS 9 255 63
+Sector size:512
+
+
+Disk /mnt/c/Users/USUARIO/proyecto-testdisk-kali/lab-output/lab-testdisk.img - 67 MB / 64 MiB - CHS 9 255 63
+     Partition			Start        End    Size in sectors
+ 1 P Linux                    0  32 33     3  47 44      49152 [LABDATA1]
+     ext4 blocksize=1024 Large_file Sparse_SB
+ 2 P Linux                    3  47 45     6  62 56      49152 [LABDATA2]
+     ext4 blocksize=1024 Large_file Sparse_SB
+

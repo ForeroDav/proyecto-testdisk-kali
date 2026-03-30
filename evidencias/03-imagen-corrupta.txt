@@ -1,0 +1,11 @@
+TestDisk 7.2, Data Recovery Utility, February 2024
+Christophe GRENIER <grenier@cgsecurity.org>
+https://www.cgsecurity.org
+Please wait...
+Disk /mnt/c/Users/USUARIO/proyecto-testdisk-kali/lab-output/lab-testdisk-corrupt.img - 67 MB / 64 MiB - CHS 9 255 63
+Sector size:512
+
+
+Disk /mnt/c/Users/USUARIO/proyecto-testdisk-kali/lab-output/lab-testdisk-corrupt.img - 67 MB / 64 MiB - CHS 9 255 63
+     Partition			Start        End    Size in sectors
+
